@@ -26,7 +26,7 @@ Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesa
 
 Düello sırasında rakibin takma adını ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Kupa düellolarında bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır; aynı Wi-Fi'daki dostluk düellolarında doğrudan diğer telefona gönderilir.
 
-Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (iki oyuncunun takma adıyla birlikte) ile uygulamanın en son açık olduğu zaman Firebase'te saklanır. Çevrimiçi olup olmadığını yalnızca arkadaşların görebilir. Düello davetleri cevaplanınca silinir. Düello sırasında iki oyuncu birbirine kısa hazır tepkiler (merhaba, GG, gülme) gönderebilir; serbest metin gönderilmez.
+Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (iki oyuncunun takma adıyla birlikte) ile uygulamanın en son açık olduğu zaman Firebase'te saklanır. Çevrimiçi olup olmadığını ve kupa maçı geçmişini yalnızca arkadaşların görebilir. Düello davetleri cevaplanınca silinir. Düello sırasında iki oyuncu birbirine kısa hazır tepkiler (merhaba, GG, gülme) gönderebilir; serbest metin gönderilmez.
 
 ### Hizmet sağlayıcılar
 
@@ -66,7 +66,7 @@ Cloud account (optional): when you sign in with Google or Apple, your account ID
 
 During a duel your opponent sees your nickname and a small copy of your profile photo, if you have set one. In trophy duels this copy is stored in Firebase so signed-in players can load it; in friendly duels on the same Wi-Fi it is sent directly to the other phone.
 
-Friends (optional): if you add friends, your friend list and requests (with both players' nicknames) and the time your app was last open are stored in Firebase. Only your friends can see whether you are online. Duel invitations are deleted once answered. During a duel both players can send each other short preset reactions (hi, GG, laugh); no free text is sent.
+Friends (optional): if you add friends, your friend list and requests (with both players' nicknames) and the time your app was last open are stored in Firebase. Only your friends can see whether you are online and your trophy match history. Duel invitations are deleted once answered. During a duel both players can send each other short preset reactions (hi, GG, laugh); no free text is sent.
 
 ### Service providers
 
