@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # Gizlilik Politikası / Privacy Policy
 
-**Pull Up Online** • Son güncelleme / Last updated: 2026-12-17
+**Pull Up Online** • Son güncelleme / Last updated: 2026-12-18
 
 
 ## Türkçe
@@ -25,6 +25,8 @@ Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil tercihin ve 
 Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, takma adın, profil fotoğrafın, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Kupa düellolarında tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür.
 
 Düello sırasında rakibin takma adını ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Kupa düellolarında bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır; aynı Wi-Fi'daki dostluk düellolarında doğrudan diğer telefona gönderilir.
+
+Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (iki oyuncunun takma adıyla birlikte) ile uygulamanın en son açık olduğu zaman Firebase'te saklanır. Çevrimiçi olup olmadığını yalnızca arkadaşların görebilir. Düello davetleri cevaplanınca silinir. Düello sırasında iki oyuncu birbirine kısa hazır tepkiler (merhaba, GG, gülme) gönderebilir; serbest metin gönderilmez.
 
 ### Hizmet sağlayıcılar
 
@@ -63,6 +65,8 @@ Local profile: your nickname, optional profile photo, language preference and fr
 Cloud account (optional): when you sign in with Google or Apple, your account ID, nickname, profile photo, trophy count, match statistics and trophy match history are stored in Firebase. In trophy duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard.
 
 During a duel your opponent sees your nickname and a small copy of your profile photo, if you have set one. In trophy duels this copy is stored in Firebase so signed-in players can load it; in friendly duels on the same Wi-Fi it is sent directly to the other phone.
+
+Friends (optional): if you add friends, your friend list and requests (with both players' nicknames) and the time your app was last open are stored in Firebase. Only your friends can see whether you are online. Duel invitations are deleted once answered. During a duel both players can send each other short preset reactions (hi, GG, laugh); no free text is sent.
 
 ### Service providers
 
