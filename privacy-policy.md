@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # Gizlilik Politikası / Privacy Policy
 
-**Pull Up Online** • Son güncelleme / Last updated: 2026-12-04
+**Pull Up Online** • Son güncelleme / Last updated: 2026-12-17
 
 
 ## Türkçe
@@ -23,6 +23,8 @@ Kamera görüntüsü yalnızca cihaz üzerinde, Google ML Kit vücut pozu algıl
 Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil tercihin ve dostluk maçı geçmişin yalnızca bu cihazda saklanır.
 
 Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, takma adın, profil fotoğrafın, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Kupa düellolarında tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür.
+
+Düello sırasında rakibin takma adını ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Kupa düellolarında bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır; aynı Wi-Fi'daki dostluk düellolarında doğrudan diğer telefona gönderilir.
 
 ### Hizmet sağlayıcılar
 
@@ -59,6 +61,8 @@ Camera frames are processed only on your device by the Google ML Kit pose detect
 Local profile: your nickname, optional profile photo, language preference and friendly match history are stored only on this device.
 
 Cloud account (optional): when you sign in with Google or Apple, your account ID, nickname, profile photo, trophy count, match statistics and trophy match history are stored in Firebase. In trophy duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard.
+
+During a duel your opponent sees your nickname and a small copy of your profile photo, if you have set one. In trophy duels this copy is stored in Firebase so signed-in players can load it; in friendly duels on the same Wi-Fi it is sent directly to the other phone.
 
 ### Service providers
 
