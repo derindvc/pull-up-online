@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # Gizlilik Politikası / Privacy Policy
 
-**Pull Up Online** • Son güncelleme / Last updated: 2026-12-18
+**Pull Up Online** • Son güncelleme / Last updated: 2026-12-21
 
 
 ## Türkçe
@@ -18,27 +18,37 @@ Pull Up Online, barfiks tekrarlarını telefon kamerasıyla sayan bir antrenman 
 
 Kamera görüntüsü yalnızca cihaz üzerinde, Google ML Kit vücut pozu algılama modeliyle işlenir. Görüntü ve video kaydedilmez, saklanmaz, paylaşılmaz ve hiçbir sunucuya gönderilmez. Kamerayı yalnızca senin onayından sonra kullanırız; onayı Ayarlar'dan geri çekebilirsin.
 
+ML Kit, görüntüden bağımsız olarak cihaz modeli, uygulama sürümü ve performans ölçümleri gibi teknik verileri Google'a gönderebilir. Kamera Deneme ekranındaki kayıt düğmesini açarsan yalnızca vücut noktalarının koordinatları bu cihaza kaydedilir; görüntü kaydedilmez ve bu dosya gönderilmez.
+
 ### Topladığımız veriler
 
-Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil tercihin ve dostluk maçı geçmişin yalnızca bu cihazda saklanır.
+Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil ve ses tercihin, seviyen, görevlerin, dostluk ve bot maçı geçmişin yalnızca bu cihazda saklanır.
 
-Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, takma adın, profil fotoğrafın, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Kupa düellolarında tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür.
+Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, bu hesabın paylaştığı e-posta adresin ve adın, takma adın, profil fotoğrafın, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Botlarla oynadığın kupalı maçların o günkü sayısı ve son zamanı da saklanır. Kupa düellolarında tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür.
 
 Düello sırasında rakibin takma adını ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Kupa düellolarında bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır; aynı Wi-Fi'daki dostluk düellolarında doğrudan diğer telefona gönderilir.
 
-Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (iki oyuncunun takma adıyla birlikte) ile uygulamanın en son açık olduğu zaman Firebase'te saklanır. Çevrimiçi olup olmadığını ve kupa maçı geçmişini yalnızca arkadaşların görebilir. Düello davetleri cevaplanınca silinir. Düello sırasında iki oyuncu birbirine kısa hazır tepkiler (merhaba, GG, gülme) gönderebilir; serbest metin gönderilmez.
+Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (iki oyuncunun takma adıyla birlikte) ile uygulamanın en son açık olduğu zaman Firebase'te saklanır. Çevrimiçi olup olmadığını ve kupa maçı geçmişini yalnızca arkadaşların görebilir. Düello davetleri cevaplanınca silinir. Düello sırasında iki oyuncu birbirine kısa hazır tepkiler (merhaba, bol şans, GG gibi) gönderebilir; serbest metin gönderilmez.
+
+Engelleme ve şikayet: bir oyuncuyu engellersen veya şikayet edersen iki oyuncunun hesap kimliği, o oyuncunun takma adı, varsa seçtiğin sebep ve tarih Firebase'te saklanır. Engellediklerini yalnızca sen, şikayetleri yalnızca geliştiriciler görür. Karşı tarafa bildirim gitmez.
+
+Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygulama dilin Firebase'te saklanır ve yalnızca düello daveti bildirimi göndermek için kullanılır. İzni telefon ayarlarından geri çekebilirsin; çıkış yapınca veya hesabını silince bu kayıt silinir.
 
 ### Hizmet sağlayıcılar
 
-Bulut özellikleri Google Firebase (Authentication, Cloud Firestore; Avrupa bölgesi) ile çalışır. Giriş için Google Sign-In ve Apple ile Giriş kullanılır. Reklam, analitik veya izleme aracı kullanmıyoruz ve verilerini satmıyoruz.
+Bulut özellikleri Google Firebase (Authentication, Cloud Firestore; Avrupa bölgesi) ile çalışır. Bildirimler Firebase Cloud Messaging, Apple'ın bildirim servisi ve isteği ileten Cloudflare Workers üzerinden gönderilir. Giriş için Google Sign-In ve Apple ile Giriş kullanılır. Reklam, analitik veya izleme aracı kullanmıyoruz ve verilerini satmıyoruz.
 
 ### Saklama süresi
 
-Çevrim içi oda kayıtları en geç 24 saat sonra silinir. Hesap verilerin, hesabını silene kadar saklanır. Yerel veriler uygulamayı silince kaldırılır.
+Hesap verilerin ve çevrim içi oda kayıtların (takma adlar, skorlar ve zamanlar) hesabını silene kadar saklanır. Yerel veriler uygulamayı silince kaldırılır.
 
 ### Hesap silme
 
-Profil ekranındaki "Hesabı sil" düğmesiyle bulut profilini, kupalarını, maç geçmişini ve giriş hesabını kalıcı olarak silebilirsin. Silme işlemi hemen yapılır ve geri alınamaz.
+Profil ekranındaki "Hesabı sil" düğmesiyle bulut profilini, kupalarını, maç geçmişini, oda kayıtlarını, engellediklerini, gönderdiğin şikayetleri ve giriş hesabını kalıcı olarak silebilirsin. Silme işlemi hemen yapılır ve geri alınamaz. Takma adın, oynadığın rakiplerin maç geçmişinde ve hakkında yapılmış şikayetlerde kalabilir; bunların da silinmesi için bize yazabilirsin.
+
+### Hakların
+
+Verilerine erişmeyi, düzeltilmesini veya silinmesini isteyebilir, işlenmesine itiraz edebilirsin. Bunun için aşağıdaki adrese yaz. Bulunduğun ülkenin veri koruma kurumuna başvurma hakkın da vardır.
 
 ### Çocuklar
 
@@ -58,27 +68,37 @@ Pull Up Online is a training and duel game that counts pull-ups with your phone 
 
 Camera frames are processed only on your device by the Google ML Kit pose detection model. Images and video are never recorded, stored, shared or sent to any server. We use the camera only after your consent, which you can withdraw in Settings.
 
+Separately from the image, ML Kit may send Google technical data such as device model, app version and performance measurements. If you turn on the record button in Camera Test, only the coordinates of body points are saved on this device; no image is saved and the file is not sent.
+
 ### Data we collect
 
-Local profile: your nickname, optional profile photo, language preference and friendly match history are stored only on this device.
+Local profile: your nickname, optional profile photo, language and sound preferences, level, quests and history of friendly and bot matches are stored only on this device.
 
-Cloud account (optional): when you sign in with Google or Apple, your account ID, nickname, profile photo, trophy count, match statistics and trophy match history are stored in Firebase. In trophy duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard.
+Cloud account (optional): when you sign in with Google or Apple, your account ID, the email address and name that account shares, your nickname, profile photo, trophy count, match statistics and trophy match history are stored in Firebase. The number of trophy matches you played against bots that day and the time of the last one are stored too. In trophy duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard.
 
 During a duel your opponent sees your nickname and a small copy of your profile photo, if you have set one. In trophy duels this copy is stored in Firebase so signed-in players can load it; in friendly duels on the same Wi-Fi it is sent directly to the other phone.
 
-Friends (optional): if you add friends, your friend list and requests (with both players' nicknames) and the time your app was last open are stored in Firebase. Only your friends can see whether you are online and your trophy match history. Duel invitations are deleted once answered. During a duel both players can send each other short preset reactions (hi, GG, laugh); no free text is sent.
+Friends (optional): if you add friends, your friend list and requests (with both players' nicknames) and the time your app was last open are stored in Firebase. Only your friends can see whether you are online and your trophy match history. Duel invitations are deleted once answered. During a duel both players can send each other short preset reactions (such as hi, good luck, GG); no free text is sent.
+
+Blocking and reporting: if you block or report a player, both players' account IDs, that player's nickname, the reason you chose (for reports) and the date are stored in Firebase. Only you can see whom you blocked, and only the developers can see reports. The other player is not notified.
+
+Notifications (optional): if you allow them, your phone's notification address and app language are stored in Firebase and used only to send duel invitations. You can withdraw permission in your phone settings; the record is deleted when you sign out or delete your account.
 
 ### Service providers
 
-Cloud features run on Google Firebase (Authentication, Cloud Firestore; European region). Google Sign-In and Sign in with Apple are used for sign-in. We use no advertising, analytics or tracking tools and we do not sell your data.
+Cloud features run on Google Firebase (Authentication, Cloud Firestore; European region). Notifications are sent through Firebase Cloud Messaging, Apple's notification service and Cloudflare Workers, which relays the request. Google Sign-In and Sign in with Apple are used for sign-in. We use no advertising, analytics or tracking tools and we do not sell your data.
 
 ### Retention
 
-Online room records are deleted within 24 hours. Account data is kept until you delete your account. Local data is removed when you uninstall the app.
+Account data and your online room records (nicknames, scores and times) are kept until you delete your account. Local data is removed when you uninstall the app.
 
 ### Account deletion
 
-Use "Delete account" on the Profile screen to permanently delete your cloud profile, trophies, match history and sign-in account. Deletion happens immediately and cannot be undone.
+Use "Delete account" on the Profile screen to permanently delete your cloud profile, trophies, match history, room records, block list, the reports you sent and sign-in account. Deletion happens immediately and cannot be undone. Your nickname may remain in the match history of opponents you played and in reports about you; write to us to have those removed too.
+
+### Your rights
+
+You can ask to access, correct or delete your data, and object to its processing, by writing to the address below. You can also complain to the data protection authority in your country.
 
 ### Children
 
