@@ -32,7 +32,7 @@ Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (
 
 Engelleme ve şikayet: bir oyuncuyu engellersen veya şikayet edersen iki oyuncunun hesap kimliği, o oyuncunun takma adı, varsa seçtiğin sebep ve tarih Firebase'te saklanır. Engellediklerini yalnızca sen, şikayetleri yalnızca geliştiriciler görür. Karşı tarafa bildirim gitmez.
 
-Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygulama dilin Firebase'te saklanır ve yalnızca düello daveti bildirimi göndermek için kullanılır. İzni telefon ayarlarından geri çekebilirsin; çıkış yapınca veya hesabını silince bu kayıt silinir.
+Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygulama dilin Firebase'te saklanır ve yalnızca düello daveti ve arkadaşlık isteği bildirimi göndermek için kullanılır. İzni telefon ayarlarından geri çekebilirsin; çıkış yapınca veya hesabını silince bu kayıt silinir.
 
 ### Hizmet sağlayıcılar
 
@@ -82,7 +82,7 @@ Friends (optional): if you add friends, your friend list and requests (with both
 
 Blocking and reporting: if you block or report a player, both players' account IDs, that player's nickname, the reason you chose (for reports) and the date are stored in Firebase. Only you can see whom you blocked, and only the developers can see reports. The other player is not notified.
 
-Notifications (optional): if you allow them, your phone's notification address and app language are stored in Firebase and used only to send duel invitations. You can withdraw permission in your phone settings; the record is deleted when you sign out or delete your account.
+Notifications (optional): if you allow them, your phone's notification address and app language are stored in Firebase and used only to notify you of duel invitations and friend requests. You can withdraw permission in your phone settings; the record is deleted when you sign out or delete your account.
 
 ### Service providers
 
