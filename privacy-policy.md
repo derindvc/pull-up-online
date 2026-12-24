@@ -5,8 +5,7 @@ permalink: /privacy-policy
 
 # Gizlilik Politikası / Privacy Policy
 
-**Pull Up Online** • Son güncelleme / Last updated: 2026-12-21
-
+**Pull Up Online** • Son güncelleme / Last updated: 2026-12-24
 
 ## Türkçe
 
@@ -22,17 +21,19 @@ ML Kit, görüntüden bağımsız olarak cihaz modeli, uygulama sürümü ve per
 
 ### Topladığımız veriler
 
-Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil ve ses tercihin, seviyen, görevlerin, dostluk ve bot maçı geçmişin yalnızca bu cihazda saklanır.
+Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil ve ses tercihin, seviyen, görevlerin, dostluk ve bot maçı geçmişin bu cihazda saklanır; giriş yapmadıysan hiçbiri sunucuya gönderilmez.
 
-Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, bu hesabın paylaştığı e-posta adresin ve adın, takma adın, profil fotoğrafın, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Botlarla oynadığın kupalı maçların o günkü sayısı ve son zamanı da saklanır. Kupa düellolarında tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür.
+Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, bu hesabın paylaştığı e-posta adresin ve adın, takma adın, profil fotoğrafın, XP'n, seviyen, serin, günlük ve haftalık görev ilerlemen, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Botlarla oynadığın kupalı maçların o günkü sayısı ve son zamanı da saklanır. Düellolarda tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür. Haftalık puanın ve rekorun da böyledir.
 
-Düello sırasında rakibin takma adını ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Kupa düellolarında bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır; aynı Wi-Fi'daki dostluk düellolarında doğrudan diğer telefona gönderilir.
+Ülke ve şehir (isteğe bağlı): bunları listeden kendin seçersin, telefonunun konumu okunmaz. Giriş yaptıysan Firebase'te saklanır ve rekor sıralamasında diğer oyunculara görünür. Sıralama ekranından istediğin zaman değiştirebilir veya kaldırabilirsin.
+
+Düello sırasında rakibin takma adını, seviyeni ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Seviyen ve bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır.
 
 Arkadaşlar (isteğe bağlı): arkadaş eklersen arkadaş listen ve isteklerin (iki oyuncunun takma adıyla birlikte) ile uygulamanın en son açık olduğu zaman Firebase'te saklanır. Çevrimiçi olup olmadığını ve kupa maçı geçmişini yalnızca arkadaşların görebilir. Düello davetleri cevaplanınca silinir. Düello sırasında iki oyuncu birbirine kısa hazır tepkiler (merhaba, bol şans, GG gibi) gönderebilir; serbest metin gönderilmez.
 
 Engelleme ve şikayet: bir oyuncuyu engellersen veya şikayet edersen iki oyuncunun hesap kimliği, o oyuncunun takma adı, varsa seçtiğin sebep ve tarih Firebase'te saklanır. Engellediklerini yalnızca sen, şikayetleri yalnızca geliştiriciler görür. Karşı tarafa bildirim gitmez.
 
-Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygulama dilin Firebase'te saklanır ve yalnızca düello daveti ve arkadaşlık isteği bildirimi göndermek için kullanılır. İzni telefon ayarlarından geri çekebilirsin; çıkış yapınca veya hesabını silince bu kayıt silinir.
+Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygulama dilin Firebase'te saklanır ve yalnızca düello daveti, arkadaşlık isteği ve istersen günlük arena saati hatırlatması göndermek için kullanılır. İzni telefon ayarlarından geri çekebilirsin; çıkış yapınca veya hesabını silince bu kayıt silinir.
 
 ### Hizmet sağlayıcılar
 
@@ -72,17 +73,19 @@ Separately from the image, ML Kit may send Google technical data such as device 
 
 ### Data we collect
 
-Local profile: your nickname, optional profile photo, language and sound preferences, level, quests and history of friendly and bot matches are stored only on this device.
+Local profile: your nickname, optional profile photo, language and sound preferences, level, quests and history of friendly and bot matches are stored on this device; if you are not signed in, none of it is sent to a server.
 
-Cloud account (optional): when you sign in with Google or Apple, your account ID, the email address and name that account shares, your nickname, profile photo, trophy count, match statistics and trophy match history are stored in Firebase. The number of trophy matches you played against bots that day and the time of the last one are stored too. In trophy duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard.
+Cloud account (optional): when you sign in with Google or Apple, your account ID, the email address and name that account shares, your nickname, profile photo, XP, level, streak, quest progress, trophy count, match statistics and trophy match history are stored in Firebase. The number of trophy matches you played against bots that day and the time of the last one are stored too. In duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard, and so are your points of the week and your record.
 
-During a duel your opponent sees your nickname and a small copy of your profile photo, if you have set one. In trophy duels this copy is stored in Firebase so signed-in players can load it; in friendly duels on the same Wi-Fi it is sent directly to the other phone.
+Country and city (optional): you choose these from a list yourself; your phone's location is not read. If you are signed in they are stored in Firebase and visible to other players on the record boards. You can change or remove them on the leaderboard screen at any time.
+
+During a duel your opponent sees your nickname, level and a small copy of your profile photo, if you have set one. Your level and this copy are stored in Firebase so signed-in players can load them.
 
 Friends (optional): if you add friends, your friend list and requests (with both players' nicknames) and the time your app was last open are stored in Firebase. Only your friends can see whether you are online and your trophy match history. Duel invitations are deleted once answered. During a duel both players can send each other short preset reactions (such as hi, good luck, GG); no free text is sent.
 
 Blocking and reporting: if you block or report a player, both players' account IDs, that player's nickname, the reason you chose (for reports) and the date are stored in Firebase. Only you can see whom you blocked, and only the developers can see reports. The other player is not notified.
 
-Notifications (optional): if you allow them, your phone's notification address and app language are stored in Firebase and used only to notify you of duel invitations and friend requests. You can withdraw permission in your phone settings; the record is deleted when you sign out or delete your account.
+Notifications (optional): if you allow them, your phone's notification address and app language are stored in Firebase and used only to notify you of duel invitations, friend requests and, if you turn it on, the daily arena hour. You can withdraw permission in your phone settings; the record is deleted when you sign out or delete your account.
 
 ### Service providers
 
@@ -107,4 +110,3 @@ The app is not directed at children under 13 and does not knowingly collect thei
 ### Contact
 
 For privacy questions and requests, write to derindvc1@gmail.com. If this policy changes, the current version is published in the app and on the store page.
-
