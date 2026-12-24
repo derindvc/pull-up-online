@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # Gizlilik Politikası / Privacy Policy
 
-**Pull Up Online** • Son güncelleme / Last updated: 2026-12-24
+**Pull Up Online** • Son güncelleme / Last updated: 2026-12-25
 
 ## Türkçe
 
@@ -26,6 +26,8 @@ Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil ve ses terci
 Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, bu hesabın paylaştığı e-posta adresin ve adın, takma adın, profil fotoğrafın, XP'n, seviyen, serin, günlük ve haftalık görev ilerlemen, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Botlarla oynadığın kupalı maçların o günkü sayısı ve son zamanı da saklanır. Düellolarda tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür. Haftalık puanın ve rekorun da böyledir.
 
 Ülke ve şehir (isteğe bağlı): bunları listeden kendin seçersin, telefonunun konumu okunmaz. Giriş yaptıysan Firebase'te saklanır ve rekor sıralamasında diğer oyunculara görünür. Sıralama ekranından istediğin zaman değiştirebilir veya kaldırabilirsin.
+
+Hile kontrolü: bir rekor kırdığında, tekrarların olağan dışı göründüğünde ve rastgele seçilen bazı kupa maçlarını kazandığında o düellodaki vücut noktalarının koordinatları, tekrar zamanların ve skor Firebase'te saklanır. Görüntü gönderilmez. Bu kayıtları yalnızca sen ve geliştiriciler okuyabilir; hesap başına en fazla 6 kayıt tutulur, yenisi eskisinin yerine geçer ve hepsi hesabınla birlikte silinir. Hile yaptığına bir geliştirici karar verirse sıralamadan gizlenebilirsin; itiraz için bize yazabilirsin.
 
 Düello sırasında rakibin takma adını, seviyeni ve, eklediysen, profil fotoğrafının küçük bir kopyasını görür. Seviyen ve bu kopya, giriş yapmış oyuncuların yükleyebilmesi için Firebase'te saklanır.
 
@@ -78,6 +80,8 @@ Local profile: your nickname, optional profile photo, language and sound prefere
 Cloud account (optional): when you sign in with Google or Apple, your account ID, the email address and name that account shares, your nickname, profile photo, XP, level, streak, quest progress, trophy count, match statistics and trophy match history are stored in Firebase. The number of trophy matches you played against bots that day and the time of the last one are stored too. In duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard, and so are your points of the week and your record.
 
 Country and city (optional): you choose these from a list yourself; your phone's location is not read. If you are signed in they are stored in Firebase and visible to other players on the record boards. You can change or remove them on the leaderboard screen at any time.
+
+Cheating checks: when you set a record, when your reps look unusual and for some randomly chosen trophy matches you win, the coordinates of your body points in that duel, the times of your reps and the score are stored in Firebase. No image is sent. Only you and the developers can read these; at most 6 are kept per account, a new one replaces an old one, and all are deleted with your account. If a developer decides that you cheated you can be hidden from the leaderboards; write to us to object.
 
 During a duel your opponent sees your nickname, level and a small copy of your profile photo, if you have set one. Your level and this copy are stored in Firebase so signed-in players can load them.
 
