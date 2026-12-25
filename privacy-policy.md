@@ -23,7 +23,7 @@ ML Kit, görüntüden bağımsız olarak cihaz modeli, uygulama sürümü ve per
 
 Yerel profil: takma adın, isteğe bağlı profil fotoğrafın, dil ve ses tercihin, seviyen, görevlerin, dostluk ve bot maçı geçmişin bu cihazda saklanır; giriş yapmadıysan hiçbiri sunucuya gönderilmez.
 
-Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, bu hesabın paylaştığı e-posta adresin ve adın, takma adın, profil fotoğrafın, XP'n, seviyen, serin, günlük ve haftalık görev ilerlemen, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Botlarla oynadığın kupalı maçların o günkü sayısı ve son zamanı da saklanır. Düellolarda tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür. Haftalık puanın ve rekorun da böyledir.
+Bulut hesabı (isteğe bağlı): Google veya Apple ile giriş yaptığında hesap kimliğin, bu hesabın paylaştığı e-posta adresin ve adın, takma adın, profil fotoğrafın, XP'n, seviyen, serin, günlük ve haftalık görev ilerlemen, kupa sayın, maç istatistiklerin ve kupa maçı geçmişin Firebase'te saklanır. Botlarla oynadığın kupalı maçların o günkü sayısı ve son zamanı da saklanır. Düellolarda tekrar sayın, hazır durumun ve bağlantı sinyalin sunucuya gönderilir. Takma adın ve kupa sayın sıralamada diğer oyunculara görünür. Haftalık puanın ve rekorun da böyledir. Barfiks düellosu ile asılma yarışının kupaları, maç geçmişi ve rekorları (asılı kalma süresi) ayrı ayrı saklanır; ikisi de sıralamada görünür.
 
 Ülke ve şehir (isteğe bağlı): bunları listeden kendin seçersin, telefonunun konumu okunmaz. Giriş yaptıysan Firebase'te saklanır ve rekor sıralamasında diğer oyunculara görünür. Sıralama ekranından istediğin zaman değiştirebilir veya kaldırabilirsin.
 
@@ -39,7 +39,9 @@ Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygu
 
 ### Hizmet sağlayıcılar
 
-Bulut özellikleri Google Firebase (Authentication, Cloud Firestore; Avrupa bölgesi) ile çalışır. Bildirimler Firebase Cloud Messaging, Apple'ın bildirim servisi ve isteği ileten Cloudflare Workers üzerinden gönderilir. Giriş için Google Sign-In ve Apple ile Giriş kullanılır. Reklam, analitik veya izleme aracı kullanmıyoruz ve verilerini satmıyoruz.
+Bulut özellikleri Google Firebase (Authentication, Cloud Firestore; Avrupa bölgesi) ile çalışır. Bildirimler Firebase Cloud Messaging, Apple'ın bildirim servisi ve isteği ileten Cloudflare Workers üzerinden gönderilir. Giriş için Google Sign-In ve Apple ile Giriş kullanılır. Analitik veya izleme aracı kullanmıyoruz ve verilerini satmıyoruz.
+
+Reklamlar: ana ekranda ve maç sonucunda Google AdMob reklamı gösterilebilir. Reklamlar kişiselleştirilmeden istenir ve seni başka uygulamalarda izlemeyiz. Google, reklamı göstermek, ölçmek ve sahteciliği önlemek için IP adresini (yaklaşık konum buradan anlaşılabilir), cihaz ve uygulama bilgilerini ve reklamla etkileşimini işler. Gereken ülkelerde önce onayın istenir; bunu Ayarlar'dan değiştirebilirsin. Kamera görüntün, vücut noktaların ve hesap bilgilerin reklam için kullanılmaz.
 
 ### Saklama süresi
 
@@ -77,7 +79,7 @@ Separately from the image, ML Kit may send Google technical data such as device 
 
 Local profile: your nickname, optional profile photo, language and sound preferences, level, quests and history of friendly and bot matches are stored on this device; if you are not signed in, none of it is sent to a server.
 
-Cloud account (optional): when you sign in with Google or Apple, your account ID, the email address and name that account shares, your nickname, profile photo, XP, level, streak, quest progress, trophy count, match statistics and trophy match history are stored in Firebase. The number of trophy matches you played against bots that day and the time of the last one are stored too. In duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard, and so are your points of the week and your record.
+Cloud account (optional): when you sign in with Google or Apple, your account ID, the email address and name that account shares, your nickname, profile photo, XP, level, streak, quest progress, trophy count, match statistics and trophy match history are stored in Firebase. The number of trophy matches you played against bots that day and the time of the last one are stored too. In duels your rep count, ready state and a connection signal are sent to the server. Your nickname and trophy count are visible to other players on the leaderboard, and so are your points of the week and your record. Trophies, match history and records (the time you hung) of the hanging contest are stored separately from those of pull-up duels; both are visible on the leaderboards.
 
 Country and city (optional): you choose these from a list yourself; your phone's location is not read. If you are signed in they are stored in Firebase and visible to other players on the record boards. You can change or remove them on the leaderboard screen at any time.
 
@@ -93,7 +95,9 @@ Notifications (optional): if you allow them, your phone's notification address a
 
 ### Service providers
 
-Cloud features run on Google Firebase (Authentication, Cloud Firestore; European region). Notifications are sent through Firebase Cloud Messaging, Apple's notification service and Cloudflare Workers, which relays the request. Google Sign-In and Sign in with Apple are used for sign-in. We use no advertising, analytics or tracking tools and we do not sell your data.
+Cloud features run on Google Firebase (Authentication, Cloud Firestore; European region). Notifications are sent through Firebase Cloud Messaging, Apple's notification service and Cloudflare Workers, which relays the request. Google Sign-In and Sign in with Apple are used for sign-in. We use no analytics or tracking tools and we do not sell your data.
+
+Ads: Google AdMob ads may be shown on the main screen and after a match. They are requested without personalisation and we do not track you across other apps. To show and measure ads and to prevent fraud, Google processes your IP address (which can reveal your approximate location), device and app information and how you interact with the ad. Where required you are asked for consent first, and you can change it in Settings. Your camera image, body points and account details are not used for ads.
 
 ### Retention
 
