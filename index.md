@@ -8,3 +8,4 @@ A training game that counts your pull-ups with the phone camera and lets you due
 
 - [Privacy Policy / Gizlilik Politikası](privacy-policy)
 - [Support / Destek](support)
+- [Account deletion / Hesap silme](account-deletion)
