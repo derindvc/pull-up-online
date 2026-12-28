@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # Gizlilik Politikası / Privacy Policy
 
-**Pull Up Online** • Son güncelleme / Last updated: 2026-12-25
+**Pull Up Online** • Son güncelleme / Last updated: 2026-12-28
 
 ## Türkçe
 
@@ -40,6 +40,8 @@ Bildirimler (isteğe bağlı): izin verirsen telefonunun bildirim adresi ve uygu
 ### Hizmet sağlayıcılar
 
 Bulut özellikleri Google Firebase (Authentication, Cloud Firestore; Avrupa bölgesi) ile çalışır. Bildirimler Firebase Cloud Messaging, Apple'ın bildirim servisi ve isteği ileten Cloudflare Workers üzerinden gönderilir. Giriş için Google Sign-In ve Apple ile Giriş kullanılır. Analitik veya izleme aracı kullanmıyoruz ve verilerini satmıyoruz.
+
+Hata raporları: uygulama çöktüğünde veya bir hata oluştuğunda Firebase Crashlytics'e hatanın teknik kaydı, zamanı, cihaz modeli, sistem ve uygulama sürümü ve rastgele bir kurulum kimliği gönderilir. Takma adın, hesap kimliğin, kamera görüntün ve vücut noktaların eklenmez. Raporlar yalnızca hataları düzeltmek için kullanılır ve 90 gün saklanır.
 
 Reklamlar: ana ekranda ve maç sonucunda Google AdMob reklamı gösterilebilir. Reklamlar kişiselleştirilmeden istenir ve seni başka uygulamalarda izlemeyiz. Google, reklamı göstermek, ölçmek ve sahteciliği önlemek için IP adresini (yaklaşık konum buradan anlaşılabilir), cihaz ve uygulama bilgilerini ve reklamla etkileşimini işler. Gereken ülkelerde önce onayın istenir; bunu Ayarlar'dan değiştirebilirsin. Kamera görüntün, vücut noktaların ve hesap bilgilerin reklam için kullanılmaz.
 
@@ -96,6 +98,8 @@ Notifications (optional): if you allow them, your phone's notification address a
 ### Service providers
 
 Cloud features run on Google Firebase (Authentication, Cloud Firestore; European region). Notifications are sent through Firebase Cloud Messaging, Apple's notification service and Cloudflare Workers, which relays the request. Google Sign-In and Sign in with Apple are used for sign-in. We use no analytics or tracking tools and we do not sell your data.
+
+Error reports: when the app crashes or an error occurs, a technical record of the error, its time, your device model, system and app version and a random installation ID are sent to Firebase Crashlytics. Your nickname, account ID, camera image and body points are not included. Reports are used only to fix errors and are kept for 90 days.
 
 Ads: Google AdMob ads may be shown on the main screen and after a match. They are requested without personalisation and we do not track you across other apps. To show and measure ads and to prevent fraud, Google processes your IP address (which can reveal your approximate location), device and app information and how you interact with the ad. Where required you are asked for consent first, and you can change it in Settings. Your camera image, body points and account details are not used for ads.
 
