@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pull Up Online</title>
+<meta property="og:title" content="Pull Up Online">
+<meta property="og:description" content="Pull-up duel: 60 seconds, your phone counts. / Barfiks düellosu: 60 saniye, tekrarları telefonun sayar.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px; background: linear-gradient(#1b4a33, #080d0b 62%) #080d0b; color: #edf7f0;
+    font: 17px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { width: 100%; max-width: 380px; }
+  h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.1; }
+  p { margin: 0 0 24px; color: #aac0b2; }
+  a { display: block; padding: 16px; margin-bottom: 12px; border-radius: 16px; font-weight: 700; text-decoration: none; }
+  #open { background: #a4edb5; color: #102419; }
+  #store { border: 1.5px solid #304a3b; color: #a4edb5; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">You're challenged!</h1>
+  <p id="text"></p>
+  <a id="open" hidden></a>
+  <a id="store" href="https://apps.apple.com/app/id6843696114"></a>
+</main>
+<script>
+  var turkish = (navigator.language || '').toLowerCase().indexOf('tr') === 0;
+  var words = turkish ? {
+    title: 'Sana meydan okundu!',
+    text: 'Uygulama yüklüyse maçı aç. Yoksa önce indir, sonra bu sayfaya dönüp maçı aç.',
+    invalid: 'Bu bağlantıda geçerli bir maç yok. Arkadaşından yeni bir bağlantı iste.',
+    open: 'Maçı aç', store: 'App Store\'dan indir'
+  } : {
+    title: 'You\'re challenged!',
+    text: 'Open the match if you have the app. Otherwise get it first, then come back here and open the match.',
+    invalid: 'There is no valid match in this link. Ask your friend for a new one.',
+    open: 'Open the match', store: 'Get it on the App Store'
+  };
+  if (turkish) document.documentElement.lang = 'tr';
+  // The same letters as DuelRules.roomCodePattern in the app.
+  var code = (new URLSearchParams(location.search).get('k') || '').toUpperCase();
+  var valid = /^[A-HJ-NP-Z2-9]{6}$/.test(code);
+  document.getElementById('title').textContent = valid ? words.title : 'Pull Up Online';
+  document.getElementById('text').textContent = valid ? words.text : words.invalid;
+  document.getElementById('store').textContent = words.store;
+  var open = document.getElementById('open');
+  open.textContent = words.open;
+  if (valid) { open.href = 'pulluponline://duel?k=' + code; open.hidden = false; }
+</script>
+</body>
+</html>
